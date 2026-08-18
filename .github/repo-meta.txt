@@ -1,0 +1,19 @@
+# GitHub repo metadata for freebase-cloud/free-cassandra-hosting
+
+DESCRIPTION (About field / Google title tag):
+Free Cassandra hosting — free cloud Apache Cassandra with CQL, no cluster to size
+
+HOMEPAGE:
+https://freebase.cloud
+
+TOPICS (10):
+cassandra
+apache-cassandra
+cql
+wide-column
+nosql
+free
+hosting
+free-database
+cloud-database
+free-tier
